@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Michelle — Gamerin & Streamerin</title>
+  <style>
+    :root{
+      --bg1:#0b0f1a;
+      --accent1:#bd34ff;
+      --accent2:#00eaff;
+      --accent3:#ff4f8b;
+      --card:#0f1525;
+      --glass:rgba(255,255,255,0.05);
+      --glass-strong:rgba(255,255,255,0.1);
+      --text:#eaf1ff;
+      --muted:#9ba7c6;
+      font-family:Inter,ui-sans-serif,system-ui,-apple-system;
+    }
+
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{background:radial-gradient(900px 500px at 10% 20%,rgba(189,52,255,0.18),transparent),radial-gradient(800px 400px at 90% 80%,rgba(0,234,255,0.12),transparent),var(--bg1);color:var(--text);padding:40px}
+
+    .wrap{max-width:1050px;margin:auto;background:rgba(255,255,255,0.02);border:1px solid rgba(255,255,255,0.05);backdrop-filter:blur(14px);padding:32px;border-radius:20px;box-shadow:0 0 40px rgba(0,0,0,0.45);}
+
+    header{display:flex;gap:24px;align-items:center;animation:fadeIn 1s ease}
+    @keyframes fadeIn{0%{opacity:0;transform:translateY(10px)}100%{opacity:1;transform:translateY(0)}}
+
+    .avatar{width:130px;height:130px;border-radius:16px;background:linear-gradient(135deg,var(--accent1),var(--accent2));display:flex;justify-content:center;align-items:center;font-size:42px;font-weight:800;box-shadow:0 0 25px rgba(0,234,255,0.25)}
+
+    h1{font-size:32px}
+    .subtitle{color:var(--muted);margin-top:6px}
+
+    .badges{display:flex;gap:10px;margin-left:auto;flex-wrap:wrap}
+    .badge{padding:8px 14px;border-radius:999px;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);font-size:13px;font-weight:600}
+
+    main{display:grid;grid-template-columns:1fr 360px;gap:24px;margin-top:26px}
+    section.card{background:var(--card);padding:20px;border-radius:16px;border:1px solid rgba(255,255,255,0.05);box-shadow:0 0 20px rgba(0,0,0,0.3)}
+
+    .list{margin-top:14px;display:flex;flex-direction:column;gap:12px}
+    .item{padding:14px;background:var(--glass);border-radius:12px;display:flex;gap:12px;align-items:flex-start}
+    .dot{width:12px;height:12px;border-radius:50%;margin-top:5px;background:linear-gradient(180deg,var(--accent2),var(--accent1))}
+
+    .btn{padding:12px 16px;border-radius:10px;border:none;background:var(--accent1);color:white;font-weight:700;cursor:pointer;transition:0.2s;box-shadow:0 0 14px rgba(189,52,255,0.4)}
+    .btn:hover{transform:translateY(-2px);box-shadow:0 0 20px rgba(189,52,255,0.6)}
+    .btn.ghost{background:transparent;border:1px solid rgba(255,255,255,0.12);color:var(--text);box-shadow:none}
+
+    /* LIVE banner */
+    .live-banner{background:linear-gradient(90deg,var(--accent3),var(--accent1));padding:10px 16px;font-weight:800;text-align:center;border-radius:12px;margin-top:10px;animation:glow 1.8s infinite}
+    @keyframes glow{0%{box-shadow:0 0 6px var(--accent3)}50%{box-shadow:0 0 18px var(--accent1)}100%{box-shadow:0 0 6px var(--accent3)}}
+
+    footer{text-align:center;margin-top:24px;color:var(--muted);font-size:13px}
+
+    @media(max-width:900px){main{grid-template-columns:1fr}header{flex-direction:column;text-align:center}.badges{justify-content:center;margin:0}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="avatar">M</div>
+      <div>
+        <h1>Hi — ich bin Michelle</h1>
+        <div class="subtitle">Valorant-Gamerin • Reyna/Clove Main • Streamerin</div>
+      </div>
+      <div class="badges">
+        <div class="badge">Reyna Main</div>
+        <div class="badge">Clove Enjoyer</div>
+        <div class="badge">Streamer</div>
+        <div class="badge">FPS Lover</div>
+      </div>
+    </header>
+
+    <div class="live-banner">🔴 LIVE — Valorant Ranked</div>
+
+    <main>
+      <div>
+        <section class="card about">
+          <h2 style="color:var(--accent2);margin:0">Über mich</h2>
+          <p style="margin-top:10px;line-height:1.6">Ich bin <strong>Michelle</strong> — leidenschaftliche <strong>Valorant-Spielerin</strong> und Streamerin. Ich spiele fast immer <strong>Reyna</strong> oder <strong>Clove</strong>, je nachdem ob ich fraggen oder mein Team unterstützen will. In meinen Streams erkläre ich meine Entscheidungen, gebe Tipps und halte die Stimmung locker & unterhaltsam.</p>
+
+          <div class="stream-cta" style="display:flex;gap:12px;margin-top:14px">
+            <button class="btn">Live schauen</button>
+            <button class="btn ghost">Letzten Clip ansehen</button>
+          </div>
+
+          <div class="list">
+            <div class="item"><span class="dot"></span><div><strong>Lieblingsagenten:</strong> Reyna für aggressive Duels — Clove für Team-Utility & smarte Replays.</div></div>
+            <div class="item"><span class="dot"></span><div><strong>Maps:</strong> Bind, Lotus, Ascent.</div></div>
+            <div class="item"><span class="dot"></span><div><strong>Stil:</strong> Mischung aus Tryhard & Humor — ich erkläre Reads, Rotationen & Aim-Strats.</div></div>
+          </div>
+        </section>
+
+        <section class="card" style="margin-top:20px">
+          <h3 style="margin:0;color:var(--accent1)">Setup</h3>
+          <p style="margin-top:8px;color:var(--muted)">PC: 240+ FPS • 1080p Cam • OBS Studio • RGB-Beleuchtung • Noise-Filter für klare Calls</p>
+        </section>
+
+        <section class="card" style="margin-top:20px">
+          <h3 style="margin:0;color:var(--accent3)">Streams & Regeln</h3>
+          <ul style="margin-top:10px;line-height:1.6;color:var(--muted)">
+            <li>Respekt & Humor first.</li>
+            <li>Fragen? Immer her damit!</li>
+            <li>Valorant-Coaching auf Anfrage.</li>
+          </ul>
+        </section>
+      </div>
+
+      <aside class="sidebar">
+        <section class="card">
+          <div style="display:flex;justify-content:space-between;align-items:center">
+            <div>
+              <div style="font-size:13px;color:var(--muted)">Status</div>
+              <div style="font-weight:800;margin-top:6px;color:var(--accent3)">LIVE</div>
+            </div>
+            <div style="text-align:right">
+              <div style="font-size:13px;color:var(--muted)">Follower</div>
+              <div style="font-weight:900;font-size:22px">1.585</div>
+            </div>
+          </div>
+        </section>
+
+        <section class="card" style="margin-top:18px">
+          <h4 style="margin:0;color:var(--accent2)">Socials</h4>
+          <p style="margin-top:10px;color:var(--muted);line-height:1.5">
+            Twitch: <strong>twitch.tv/michelle</strong><br>
+            TikTok: <strong>@michelle.valorant</strong><br>
+            Discord: <strong>Michelle#1234</strong>
+          </p>
+        </section>
+
+
+        </section>
+      </aside>
+    </main>
+  </div>
+</body>
+</html>
